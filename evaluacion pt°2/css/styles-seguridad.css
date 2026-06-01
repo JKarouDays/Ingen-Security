@@ -1,0 +1,70 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.barra-navegacion {
+    border-bottom: 3px solid #cc9900;
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+.wrapper-contenido {
+    background-image: linear-gradient(rgba(255, 230, 80, 0.65), rgba(255, 230, 80, 0.65)), url('../img/ingen-security.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: calc(100vh - 43px - 56px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+    padding-bottom: 70px;
+}
+
+.contenedor-central-seguridad {
+    max-width: 600px;
+    width: 100%;
+    padding: 15px;
+}
+
+.contenedor-texto {
+    background-color: #ffffff;
+    border: 2px solid #212529;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.seccion-titulo {
+    border-left: 5px solid #990000;
+    padding-left: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin: 0;
+}
+
+.bloque-espacio {
+    margin-bottom: 20px;
+}
+
+.btn-bloque {
+    width: 100%;
+    padding: 12px;
+    text-transform: uppercase;
+    border: 2px solid #212529;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.bloque-respuesta {
+    text-align: left;
+    background-color: #ffffff;
+    border: 1px solid #212529;
+    padding: 15px;
+    margin-top: 5px;
+    border-radius: 4px;
+}

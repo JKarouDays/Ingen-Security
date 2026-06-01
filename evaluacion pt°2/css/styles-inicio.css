@@ -1,0 +1,47 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.barra-navegacion {
+    border-bottom: 3px solid #cc9900;
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+.wrapper-contenido {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), url('../img/systems.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: calc(100vh - 43px - 56px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.contenedor-texto {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid #212529;
+    border-radius: 6px;
+    padding: 40px;
+    max-width: 700px;
+    width: 100%;
+}
+
+.contenedor-datos-inferiores {
+    margin-top: 30px;
+}
+
+.seccion-titulo {
+    border-left: 5px solid #990000;
+    padding-left: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    display: inline-block;
+}

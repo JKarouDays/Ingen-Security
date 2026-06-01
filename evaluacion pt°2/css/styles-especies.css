@@ -1,0 +1,87 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.barra-navegacion {
+    border-bottom: 3px solid #cc9900;
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+.wrapper-contenido {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), url('../img/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: calc(100vh - 43px - 56px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+.contenedor-titulo-pagina {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid #212529;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 30px;
+    display: inline-block;
+}
+
+.seccion-titulo {
+    border-left: 5px solid #990000;
+    padding-left: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin: 0;
+}
+
+#myCarousel {
+    float: none;
+    margin: 0 auto;
+    max-width: 800px;
+    width: 100%;
+}
+
+.carousel-inner .item img {
+    height: 480px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.fondo-texto-dino {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 6px;
+    border-top: 4px solid #990000;
+    bottom: 30px;
+    color: #212529;
+    text-shadow: none;
+    border: 1px solid #212529;
+}
+
+.fondo-texto-dino h3 {
+    color: #990000;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.fondo-texto-dino p {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.carousel-indicators li {
+    border: 1px solid #990000;
+}
+
+.carousel-indicators .active {
+    background-color: #990000;
+}

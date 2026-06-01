@@ -1,0 +1,66 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.barra-navegacion {
+    border-bottom: 3px solid #cc9900;
+    margin-bottom: 0;
+    border-radius: 0;
+}
+
+.wrapper-contenido {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.35)), url('../img/background2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: calc(100vh - 43px - 56px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+    padding-bottom: 70px;
+}
+
+.contenedor-central-registro {
+    width: 100%;
+}
+
+.box-formulario {
+    border: 2px solid #212529;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 6px;
+    overflow: hidden;
+    max-width: 450px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.imagen-cabecera-card {
+    height: 150px;
+    width: 100%;
+    object-fit: cover;
+    border-bottom: 2px solid #cc9900;
+}
+
+.seccion-titulo {
+    border-left: 5px solid #990000;
+    padding-left: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.campo-entrada {
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    color: #212529;
+}
+
+.btn-envio {
+    text-transform: uppercase;
+    margin-top: 15px;
+    padding: 10px;
+}
